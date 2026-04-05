@@ -1,0 +1,7 @@
+{
+  "startupCommands": [
+    "npm install; npx vite --host 0.0.0.0 --port 5173"
+  ],
+  "projectId": "302e337f-73c0-49b8-88ac-0ae9cb0a6d83",
+  "templateId": "any"
+}

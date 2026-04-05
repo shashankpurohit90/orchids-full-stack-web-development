@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-corex-blue: #0f172a;
+  --color-corex-dark: #020617;
+  --color-corex-accent: #3b82f6;
+  --color-corex-accent-light: #60a5fa;
+  --color-corex-purple: #8b5cf6;
+  --color-corex-teal: #14b8a6;
+  --color-corex-gray: #94a3b8;
+  --color-corex-light: #f1f5f9;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 4px;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6, #14b8a6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(59, 130, 246, 0.1);
+}
